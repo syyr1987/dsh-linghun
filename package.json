@@ -13,7 +13,7 @@
       "patch": "./cordis.patch.yml"
     },
     "compatibility": {
-      "dsh": ">=0.1.0-rc.7 <0.3.0",
+      "dsh": ">=0.1.0-rc.7 <0.4.0",
       "node": ">=20.18",
       "profiles": [
         "web"
@@ -25,6 +25,7 @@
     "ontology.js",
     "identity.js",
     "memory.js",
+    "errorContract.js",
     "cordis.patch.yml",
     "README.md",
     "README.zh.md",
@@ -54,9 +55,9 @@
     "@deepseek-ai/schemastery": "^3.18.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-home-paths": "^0.1.0-rc.7 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-settings": "^0.1.0-rc.7 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-tools": "^0.1.0-rc.7 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-home-paths": "^0.1.0-rc.7 || ^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/dsh-settings": "^0.1.0-rc.7 || ^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.7 || ^0.2.0-rc.1 || ^0.3.0-rc.1"
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs"

@@ -841,7 +841,7 @@ test("fix: 沉淀三本体分流——event→记忆本体 / fact high→知识�
     );
     await consolidated.execute({}, {});
   });
-  const memoryOnt = readFileSync(join(memDir, "memory_ontology.md"), "utf8");
+  const memoryOnt = readFileSync(join(memDir, "memory_timeline.md"), "utf8");
   const knowledgeOnt = readFileSync(join(memDir, "knowledge_ontology.md"), "utf8");
   const rules = readFileSync(join(memDir, "rules.md"), "utf8");
   assert.ok(memoryOnt.includes("金之杰 | 决定"), "event 进记忆本体档案（事件时间线）");
