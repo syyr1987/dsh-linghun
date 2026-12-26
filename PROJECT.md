@@ -65,7 +65,7 @@
 
 ```
 linghun-plugin/
-├── package.json        # dsh 字段声明（bundle.patch / compatibility）
+├── package.json        # dsh 字段声明（bundle.patch）；兼容范围写 engines.dsh
 ├── cordis.patch.yml    # Cordis 挂载声明
 ├── index.js            # 插件主入口（sections + tools + settings + 人设文件 + memory_project）
 ├── ontology.js         # 本体投影与记忆（parseOntology/hitThemeByAlias/writeOntologySafe/appendRulesSafe）

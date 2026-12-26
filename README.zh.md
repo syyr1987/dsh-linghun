@@ -23,7 +23,7 @@
 dsh plugin --profile web add dsh-linghun
 ```
 
-要求：DSH >= 0.1.0-rc.7（< 0.2.0），Node.js >= 20.18。
+要求：DSH >= 0.1.0-rc.7（< 0.5.0），Node.js >= 20.18。
 
 ## 用法
 

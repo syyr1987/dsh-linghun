@@ -38,7 +38,7 @@ and experience keeps flowing back into the next round. Endless planning is cut o
 dsh plugin --profile web add dsh-linghun
 ```
 
-Requires DSH >= 0.1.0-rc.7 (< 0.2.0), Node.js >= 20.18.
+Requires DSH >= 0.1.0-rc.7 (< 0.5.0), Node.js >= 20.18.
 
 ## Usage
 
